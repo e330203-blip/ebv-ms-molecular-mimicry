@@ -1,0 +1,15 @@
+{
+    "GLIALCAM_Ser376": {
+        "sequence": "ATGRTHSSPPRAPSSPGRSR",
+        "position": 376,
+        "residue": "S",
+        "phosphorylated": false
+    },
+    "GLIALCAM_pSer376": {
+        "sequence": "ATGRTHSSPPRAPSSPGRSR",
+        "position": 376,
+        "residue": "S",
+        "phosphorylated": true,
+        "modification": "Phosphorylation"
+    }
+}

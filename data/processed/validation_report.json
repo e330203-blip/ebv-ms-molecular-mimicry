@@ -1,0 +1,31 @@
+{
+    "status": "SUCCESS",
+    "timestamp_utc": "2026-12-30T06:43:59.315562+00:00",
+    "EBNA1": {
+        "accession": "P03211",
+        "length": 641,
+        "epitope_positions": "386-405",
+        "epitope": "SQSSSSGSPPRRPPPGRRPF"
+    },
+    "GLIALCAM": {
+        "accession": "Q14CZ8",
+        "length": 416,
+        "epitope_positions": "370-389",
+        "epitope": "ATGRTHSSPPRAPSSPGRSR",
+        "residue_376": "S"
+    },
+    "PTM_states": [
+        "GLIALCAM_Ser376",
+        "GLIALCAM_pSer376"
+    ],
+    "PDB_7K7R": {
+        "status": "FOUND"
+    },
+    "checks": {
+        "EBNA1_length": true,
+        "GLIALCAM_length": true,
+        "EBNA1_epitope_length": true,
+        "GLIALCAM_epitope_length": true,
+        "GLIALCAM_Ser376": true
+    }
+}
