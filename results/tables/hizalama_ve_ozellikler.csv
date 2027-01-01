@@ -1,0 +1,4 @@
+﻿Sample,Sequence,Length_aa,Phosphorylated,GRAVY,Molecular_Weight_Da,Net_Charge_pH7_4,Alignment_Score,Alignment_Length,Identities,Identity_Percent,Positives,Gaps,Query_Coverage_Percent,Subject_Coverage_Percent
+EBNA1,SQSSSSGSPPRRPPPGRRPF,20,False,-1.6949999999999998,2137.3187,3.2531278394422194,,,,,,,,
+GLIALCAM_Ser376,ATGRTHSSPPRAPSSPGRSR,20,False,-1.51,2062.2109,3.6443282661740297,42.0,11.0,8.0,72.73,8.0,1.0,50.0,50.0
+GLIALCAM_pSer376,ATGRTHSSPPRAPSSPGRSR,20,True,-1.51,2142.1772,1.6443282661740297,42.0,11.0,8.0,72.73,8.0,1.0,50.0,50.0

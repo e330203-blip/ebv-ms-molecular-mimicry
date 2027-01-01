@@ -1,0 +1,25 @@
+{
+    "analysis": "Local sequence alignment and physicochemical comparison",
+    "timestamp_utc": "2027-01-01T13:34:14.511601+00:00",
+    "algorithm": "Smith-Waterman",
+    "matrix": "PAM30",
+    "gap_open": -9,
+    "gap_extend": -1,
+    "pH": 7.4,
+    "phosphate_mass_addition_Da": 79.9663,
+    "phosphate_charge_assumption": -2.0,
+    "note": "GRAVY is calculated from the unmodified amino acid sequence. Phosphorylation is not directly modelled in GRAVY. The phosphate charge correction is an approximate project assumption.",
+    "alignment": {
+        "score": 42.0,
+        "length": 11,
+        "identities": 8,
+        "identity_percent": 72.72727272727273,
+        "positives": 8,
+        "gaps": 1,
+        "query_coverage_percent": 50.0,
+        "subject_coverage_percent": 50.0,
+        "shared_motifs": [
+            "SPPR"
+        ]
+    }
+}

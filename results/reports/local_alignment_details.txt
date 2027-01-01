@@ -1,0 +1,33 @@
+EBNA1 - GLIALCAM LOCAL ALIGNMENT
+==================================================
+
+Date UTC: 2027-01-01T13:34:13.323272+00:00
+
+Algorithm: Smith-Waterman
+Matrix: PAM30
+Gap opening: -9
+Gap extension: -1
+
+EBNA1 sequence:
+SQSSSSGSPPRRPPPGRRPF
+
+GLIALCAM sequence:
+ATGRTHSSPPRAPSSPGRSR
+
+ALIGNMENT:
+target            7 SPPRRP-PPGR 17
+                  0 ||||.|-.||| 11
+query             7 SPPRAPSSPGR 18
+
+
+Score: 42.0
+Alignment length: 11
+Identities: 8
+Identity (%): 72.73
+Positives: 8
+Gaps: 1
+Query coverage (%): 50.00
+Subject coverage (%): 50.00
+
+Shared motifs:
+- SPPR
