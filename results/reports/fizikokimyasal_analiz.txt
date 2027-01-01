@@ -1,0 +1,60 @@
+PHYSICOCHEMICAL ANALYSIS REPORT
+=======================================================
+
+Analysis date (UTC): 2027-01-01T16:28:21.376381+00:00
+
+pH used for charge estimation: 7.4
+Molecular mass basis: Average molecular mass (monoisotopic=False)
+Phosphate average mass shift: +79.9800 Da
+Phosphate charge adjustment assumption: -2.0000
+
+SAMPLE: EBNA1
+---------------------------------------------
+Sequence: SQSSSSGSPPRRPPPGRRPF
+Length: 20 aa
+Phosphorylation modelled: False
+GRAVY: -1.6950
+GRAVY PTM status: Not directly modelled from standard sequence
+Base molecular mass: 2137.3187 Da
+Applied phosphate mass shift: 0.0000 Da
+Final molecular mass: 2137.3187 Da
+Base estimated net charge at pH 7.4: 3.2531
+Applied phosphate charge adjustment: 0.0000
+Final estimated net charge at pH 7.4: 3.2531
+
+SAMPLE: GLIALCAM_Ser376
+---------------------------------------------
+Sequence: ATGRTHSSPPRAPSSPGRSR
+Length: 20 aa
+Phosphorylation modelled: False
+GRAVY: -1.5100
+GRAVY PTM status: Not directly modelled from standard sequence
+Base molecular mass: 2062.2109 Da
+Applied phosphate mass shift: 0.0000 Da
+Final molecular mass: 2062.2109 Da
+Base estimated net charge at pH 7.4: 3.6443
+Applied phosphate charge adjustment: 0.0000
+Final estimated net charge at pH 7.4: 3.6443
+
+SAMPLE: GLIALCAM_pSer376
+---------------------------------------------
+Sequence: ATGRTHSSPPRAPSSPGRSR
+Length: 20 aa
+Phosphorylation modelled: True
+GRAVY: -1.5100
+GRAVY PTM status: Not directly modelled from standard sequence
+Base molecular mass: 2062.2109 Da
+Applied phosphate mass shift: 79.9800 Da
+Final molecular mass: 2142.1909 Da
+Base estimated net charge at pH 7.4: 3.6443
+Applied phosphate charge adjustment: -2.0000
+Final estimated net charge at pH 7.4: 1.6443
+
+SCIENTIFIC LIMITATIONS
+---------------------------------------------
+1. GRAVY is calculated from the standard amino acid sequence. The phosphorylation modification is not directly represented in this calculation.
+2. Molecular mass refers to the theoretical 20-aa peptide, not the full-length GLIALCAM protein.
+3. The +79.98 Da correction is the average-mass phosphorylation shift used in this project.
+4. The -2.0 charge correction is an approximate project assumption, not an experimental measurement or a site-specific pKa calculation.
+5. These calculations do not model three-dimensional structure, solvent accessibility, or antibody binding.
+6. The pSer376 sample is a modelled phosphorylation state. This script does not establish whether the residue is phosphorylated in a biological sample.

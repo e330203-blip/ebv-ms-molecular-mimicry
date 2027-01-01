@@ -1,15 +1,76 @@
 {
     "analysis": "Local sequence alignment and physicochemical comparison",
-    "timestamp_utc": "2027-01-01T13:34:14.511601+00:00",
-    "algorithm": "Smith-Waterman",
-    "matrix": "PAM30",
-    "gap_open": -9,
-    "gap_extend": -1,
-    "pH": 7.4,
-    "phosphate_mass_addition_Da": 79.9663,
-    "phosphate_charge_assumption": -2.0,
-    "note": "GRAVY is calculated from the unmodified amino acid sequence. Phosphorylation is not directly modelled in GRAVY. The phosphate charge correction is an approximate project assumption.",
-    "alignment": {
+    "timestamp_utc": "2027-01-01T16:28:22.454139+00:00",
+    "input_files": {
+        "EBNA1": "data/processed/EBNA1_386-405.fasta",
+        "GLIALCAM_Ser376": "data/processed/GLIALCAM_Ser376_370-389.fasta",
+        "GLIALCAM_pSer376": "data/processed/GLIALCAM_pSer376_370-389.fasta"
+    },
+    "alignment_parameters": {
+        "algorithm": "Smith-Waterman local alignment",
+        "matrix": "PAM30",
+        "gap_open": -9,
+        "gap_extend": -1
+    },
+    "physicochemical_parameters": {
+        "pH": 7.4,
+        "molecular_mass_basis": "Average molecular mass (monoisotopic=False)",
+        "phosphate_average_mass_shift_Da": 79.98,
+        "phosphate_charge_adjustment": -2.0
+    },
+    "scientific_assumptions_and_limitations": {
+        "GRAVY_directly_models_phosphorylation": false,
+        "phosphate_charge_adjustment_is_approximate": true,
+        "mass_is_for_20aa_peptide_not_full_protein": true,
+        "three_dimensional_structure_is_modelled": false,
+        "antibody_cross_reactivity_is_established": false,
+        "pSer376_is_a_modelled_state_not_verified_by_this_script": true
+    },
+    "physicochemical_results": {
+        "EBNA1": {
+            "sequence": "SQSSSSGSPPRRPPPGRRPF",
+            "length_aa": 20,
+            "phosphorylation_modelled": false,
+            "GRAVY": -1.6949999999999998,
+            "GRAVY_PTM_Status": "Not directly modelled from standard sequence",
+            "molecular_weight_basis": "Average molecular mass (monoisotopic=False)",
+            "base_molecular_weight_Da": 2137.3187,
+            "phosphate_mass_shift_Da": 0.0,
+            "final_molecular_weight_Da": 2137.3187,
+            "base_net_charge_pH7_4": 3.2531278394422194,
+            "phosphate_charge_adjustment": 0.0,
+            "final_net_charge_pH7_4": 3.2531278394422194
+        },
+        "GLIALCAM_Ser376": {
+            "sequence": "ATGRTHSSPPRAPSSPGRSR",
+            "length_aa": 20,
+            "phosphorylation_modelled": false,
+            "GRAVY": -1.51,
+            "GRAVY_PTM_Status": "Not directly modelled from standard sequence",
+            "molecular_weight_basis": "Average molecular mass (monoisotopic=False)",
+            "base_molecular_weight_Da": 2062.2109,
+            "phosphate_mass_shift_Da": 0.0,
+            "final_molecular_weight_Da": 2062.2109,
+            "base_net_charge_pH7_4": 3.6443282661740297,
+            "phosphate_charge_adjustment": 0.0,
+            "final_net_charge_pH7_4": 3.6443282661740297
+        },
+        "GLIALCAM_pSer376": {
+            "sequence": "ATGRTHSSPPRAPSSPGRSR",
+            "length_aa": 20,
+            "phosphorylation_modelled": true,
+            "GRAVY": -1.51,
+            "GRAVY_PTM_Status": "Not directly modelled from standard sequence",
+            "molecular_weight_basis": "Average molecular mass (monoisotopic=False)",
+            "base_molecular_weight_Da": 2062.2109,
+            "phosphate_mass_shift_Da": 79.98,
+            "final_molecular_weight_Da": 2142.1909,
+            "base_net_charge_pH7_4": 3.6443282661740297,
+            "phosphate_charge_adjustment": -2.0,
+            "final_net_charge_pH7_4": 1.6443282661740297
+        }
+    },
+    "alignment_results": {
         "score": 42.0,
         "length": 11,
         "identities": 8,
@@ -21,5 +82,12 @@
         "shared_motifs": [
             "SPPR"
         ]
+    },
+    "outputs": {
+        "csv": "results/tables/hizalama_ve_ozellikler.csv",
+        "metadata": "results/tables/hizalama_metadata.json",
+        "alignment_report": "results/reports/local_alignment_details.txt",
+        "physicochemical_report": "results/reports/fizikokimyasal_analiz.txt",
+        "figure": "results/figures/fizikokimyasal_karsilastirma.png"
     }
 }
