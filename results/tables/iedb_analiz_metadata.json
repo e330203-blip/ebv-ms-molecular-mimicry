@@ -1,0 +1,74 @@
+{
+    "analysis": "IEDB B-cell assay analysis",
+    "analysis_timestamp_utc": "2027-01-01T15:34:33.921573+00:00",
+    "source": "Immune Epitope Database (IEDB)",
+    "inputs": {
+        "EBNA1": {
+            "dataset": "EBNA1",
+            "filename": "iedb_ebna1_bcell.csv",
+            "sha256": "d108c57f9c1859e115edc2250c0d09a686a2a7ac6bf0151a10b9af59599a5160",
+            "record_count": 1436,
+            "column_mapping": {
+                "sequence": "Epitope - Name",
+                "outcome": "Assay - Qualitative Measure",
+                "assay_id": null,
+                "host": "Host - Name",
+                "source_organism": "Epitope - Source Organism",
+                "source_molecule": "Epitope - Source Molecule",
+                "pmid": "Reference - PMID",
+                "reference_title": "Reference - Title",
+                "assay_method": "Assay - Method",
+                "modifications": [
+                    "Epitope - Modifications",
+                    "Epitope - Modified residues"
+                ]
+            }
+        },
+        "GLIALCAM": {
+            "dataset": "GLIALCAM",
+            "filename": "iedb_glialcam_bcell.csv",
+            "sha256": "73700f2a091e76c60301658dbded757a0697b7d680de700bb4cf3d6a17e90293",
+            "record_count": 1592,
+            "column_mapping": {
+                "sequence": "Epitope - Name",
+                "outcome": "Assay - Qualitative Measure",
+                "assay_id": null,
+                "host": "Host - Name",
+                "source_organism": "Epitope - Source Organism",
+                "source_molecule": "Epitope - Source Molecule",
+                "pmid": "Reference - PMID",
+                "reference_title": "Reference - Title",
+                "assay_method": "Assay - Method",
+                "modifications": [
+                    "Epitope - Modifications",
+                    "Epitope - Modified residues"
+                ]
+            }
+        }
+    },
+    "parameters": {
+        "minimum_shared_contiguous_residues": 4,
+        "target_sequences": {
+            "ebna1": "SQSSSSGSPPRRPPPGRRPF",
+            "glialcam": "ATGRTHSSPPRAPSSPGRSR"
+        },
+        "outcome_categories": [
+            "Positive",
+            "Negative",
+            "Other / Unclassified",
+            "Missing"
+        ]
+    },
+    "outputs": {
+        "summary": "results/tables/iedb_ozet_bcell.csv",
+        "audit": "results/tables/iedb_kayit_denetime.csv",
+        "matches": "results/tables/iedb_eslesme_kayitlari.csv"
+    },
+    "interpretation_limits": [
+        "Sequence similarity alone does not prove antibody cross-reactivity.",
+        "A positive B-cell assay does not prove molecular mimicry.",
+        "A missing IEDB record is not a negative assay result.",
+        "Phosphorylation status is reported only when explicitly annotated.",
+        "Shared short sequence segments are candidate matches, not biological proof."
+    ]
+}

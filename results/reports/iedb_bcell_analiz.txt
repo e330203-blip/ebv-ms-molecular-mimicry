@@ -1,0 +1,54 @@
+IEDB B-CELL ANALYSIS REPORT
+=======================================================
+Analysis date (UTC): 2027-01-01T15:34:33.921573+00:00
+
+DATASET: EBNA1
+----------------------------------------
+dataset: EBNA1
+target_protein: EBNA1
+input_file: iedb_ebna1_bcell.csv
+total_assay_records: 1436
+unique_assay_ids: None
+unique_epitope_sequences: 537
+positive_records: 1121
+negative_records: 315
+other_or_missing_outcome_records: 0
+human_host_records: 1436
+phosphorylation_annotated_records: 0
+exact_or_contained_target_matches: 52
+records_sharing_4plus_aa_with_EBNA1: 168
+records_sharing_4plus_aa_with_GLIALCAM: 82
+sequence_column: Epitope - Name
+outcome_column: Assay - Qualitative Measure
+host_column: Host - Name
+source_organism_column: Epitope - Source Organism
+modification_columns: Epitope - Modifications; Epitope - Modified residues
+
+DATASET: GLIALCAM
+----------------------------------------
+dataset: GLIALCAM
+target_protein: GLIALCAM
+input_file: iedb_glialcam_bcell.csv
+total_assay_records: 1592
+unique_assay_ids: None
+unique_epitope_sequences: 545
+positive_records: 1277
+negative_records: 315
+other_or_missing_outcome_records: 0
+human_host_records: 1592
+phosphorylation_annotated_records: 93
+exact_or_contained_target_matches: 47
+records_sharing_4plus_aa_with_EBNA1: 219
+records_sharing_4plus_aa_with_GLIALCAM: 143
+sequence_column: Epitope - Name
+outcome_column: Assay - Qualitative Measure
+host_column: Host - Name
+source_organism_column: Epitope - Source Organism
+modification_columns: Epitope - Modifications; Epitope - Modified residues
+
+SCIENTIFIC LIMITATIONS
+----------------------------------------
+Sequence similarity alone does not establish molecular mimicry or cross-reactivity.
+A positive B-cell assay is evidence for the reported assay outcome, not proof that antibodies cross-react with the second protein.
+No database record means that no matching record was found in the exported query. It is not a negative experimental result.
+Phosphorylation is considered annotated only when the exported modification text explicitly indicates it.
